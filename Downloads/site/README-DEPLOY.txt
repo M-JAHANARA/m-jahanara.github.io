@@ -1,1 +1,0 @@
-Upload all files and folders in this package to the ROOT of repository m-jahanara.github.io. Keep fa/index.html in the fa folder. English: https://m-jahanara.github.io/ ; Persian: https://m-jahanara.github.io/fa/ . Then submit https://m-jahanara.github.io/sitemap.xml in Google Search Console.
